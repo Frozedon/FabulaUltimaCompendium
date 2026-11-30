@@ -10,7 +10,8 @@
 	"version": "3.3.0",
 	"compatibility": {
 		"minimum": "13",
-		"verified": "13"
+		"verified": "13",
+		"maximum": "13"
 	},
 	"relationships":{
 		"systems":[{
@@ -18,7 +19,7 @@
 			"type": "system",
 			"manifest": "https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/releases/latest/download/system.json",
 			"compatibility": {
-				"verified": "4.15.0"
+				"verified": "4.16.3"
 			}
 		}]
 	},
